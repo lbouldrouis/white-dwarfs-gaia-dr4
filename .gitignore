@@ -6,3 +6,5 @@ __pycache__/
 data/WD_XP_dr4.parquet
 data/gaia_results.csv
 data/targets.xml
+data/MWDD_DR4.parquet
+data/MWDD_XP_candidates.parquet
