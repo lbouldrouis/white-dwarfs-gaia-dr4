@@ -19,8 +19,8 @@ from pathlib import Path
 import pandas as pd
 from gaiaxpy import PhotometricSystem, generate
 
-DEFAULT_INPUT = "DESI_Kilic_DZs_GaiaDR4_XP.parquet"
-DEFAULT_SYSTEMS = ["DR4_JKC", "DR4_SDSS", "DR4_PanSTARRS1"]
+DEFAULT_INPUT = "../data/DESI_Kilic_DZs_GaiaDR4_XP.parquet"
+DEFAULT_SYSTEMS = ["DR4_JKC", "DR4_SDSS", "DR4_PanSTARRS1", "DR4_Pristine_Ca_HK", "DR4_Pristine_Ca_HK_Std"]
 RELEASE = "dr4"
 
 # Columns that exist in both XP tables; continuous-table versions carry 'xpspec_'
