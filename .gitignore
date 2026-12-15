@@ -3,3 +3,6 @@
 __pycache__/
 .venv/
 .env
+data/WD_XP_dr4.parquet
+data/gaia_results.csv
+data/targets.xml
